@@ -1,3 +1,1 @@
-///
-규칙 필요
-///
+Rule1. for now, you can refer to [here](https://gist.github.com/MarcDiethelm/7303312)
