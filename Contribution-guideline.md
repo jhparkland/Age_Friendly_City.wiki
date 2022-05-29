@@ -4,7 +4,7 @@ ex) **help wanted** Label 부착 시, 특정 문제에 대한 도움을 요하�
 ex) **extra attention** Label 부착 시, 긴급한 사항을 다루는 이슈로 판단
 ...  
   
- ### => <u>해당 issue 주제 파악 용이<u/>
+ => <u>해당 issue 주제 파악 용이<u/>
 ***
 ## Pull requests 가이드라인
  - 내용이 중복 되는 것을 방지하기 위해 진행하고자 하는 주제를 issue에 작성  
@@ -18,9 +18,9 @@ ex) **extra attention** Label 부착 시, 긴급한 사항을 다루는 이슈�
  - 다른 기여자 2인 이상 찬성 시, merge 진행  
  - 개인이 self-merge 진행 시, conflicts로 인해 다른 기여자들의 Pull requests의 지체를 야기하므로 이를 금함  
   
- => ### <u>발생 가능 conflicts 사전 예방</u> 
+ => <u>발생 가능 conflicts 사전 예방</u> 
 ***
 ## commit
  - Issues에 언급된 내용을 수정하고 이를 commit시 " #번호 " 활용 
    
- => ###<u>변경 사항 참고에 용이</u> 
+ => <u>변경 사항 참고에 용이</u> 
