@@ -1,3 +1,4 @@
+***
 ### **Issues 가이드라인** 
  - 필요 시, Label 적극 활용  
 ex) **help wanted** Label 부착 시, 특정 문제에 대한 도움을 요하는 이슈로 판단  
@@ -18,3 +19,4 @@ ex) **extra attention** Label 부착 시, 긴급한 사항을 다루는 이슈�
 ***
 ### commit
  - Issues에 언급된 내용을 수정하고 이를 commit시 #번호를 적으면 기여자들이 변경사항 참고에 용이  
+***
