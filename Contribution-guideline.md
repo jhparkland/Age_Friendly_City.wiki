@@ -1,7 +1,9 @@
 ## Issues 가이드라인 
+ - issue 제목 통일
+ ex) "**자료 추가 : (세부 내용)**"
  - 필요 시, labels 적극 활용  
-ex) **help wanted** label 부착 시, 특정 문제에 대한 도움을 요하는 이슈로 판단  
-ex) **extra attention** label 부착 시, 긴급한 사항을 다루는 이슈로 판단
+ ex) **help wanted** label 부착 시, 특정 문제에 대한 도움을 요하는 이슈로 판단  
+ ex) **extra attention** label 부착 시, 긴급한 사항을 다루는 이슈로 판단
   
  => <u>해당 issue 주제 파악 용이<u/>
 ***
