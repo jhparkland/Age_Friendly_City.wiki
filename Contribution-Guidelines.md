@@ -5,12 +5,11 @@
  - 필요 시, labels 적극 활용  
  ex) **help wanted** label 부착 시, 특정 문제에 대한 도움을 요하는 이슈로 판단  
  ex) **extra attention** label 부착 시, 긴급한 사항을 다루는 이슈로 판단
- - 본인이 진행하고자 하는 주제를 issue에 작성하여 선점
+ - 중복 방지를 위하여 진행하고자 하는 주제를 issue에 작성하여 선점
   
  => <u>해당 issue 주제 파악 용이 및 작업 능률 향상<u/>
 ***
-## Pull requests 가이드라인
- - 내용이 중복 되는 것을 방지하기 위해 진행하고자 하는 주제를 issue에 작성  
+## Pull requests 가이드라인 
  - 내용 삭제 시, conflicts방지를 위해 issue에 삭제할 내용 언급   
  - Pull requests 생성 시, 삭제 및 추가 내용 남기기   
   
@@ -19,7 +18,8 @@
 ***
 ## Merge 가이드라인
  - 다른 기여자 2인 이상 찬성 시, merge 진행  
- - self-merge 진행 시, conflicts 발생으로 인한 다른 기여자들의 Pull requests의 지체를 야기하므로 이를 금함  
+ - self-merge 진행 시, conflicts 발생으로 인한 다른 기여자들의 Pull requests의 지체를 야기하므로 이를 금함 
+ - 요건이 충족 된 pull request 대상 merge 진행 이전, 동의 한 기여자들이 드러나는 스크린샷을 설명란에 첨부 
   
  => <u>발생 가능 conflicts 사전 예방</u> 
 ***
