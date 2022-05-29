@@ -5,7 +5,7 @@ ex) **help wanted** Label 부착 시, 특정 문제에 대한 도움을 요하�
 ex) **extra attention** Label 부착 시, 긴급한 사항을 다루는 이슈로 판단
 ...  
 => 다른 유저가 어떤 글인지 파악하기 수월 
-
+***
 ### Pull requests 가이드라인
  - 내용이 중복 되는 것을 방지하기 위해 본인이 하고자 하는 주제를 issue에 작성  
  - 내용을 삭제할 시 conflict방지를 위해 issue에 삭제할 내용 언급   
