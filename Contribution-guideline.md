@@ -14,8 +14,8 @@ ex) **extra attention** Label 부착 시, 긴급한 사항을 다루는 이슈�
 ***
 ### Merge 가이드라인
  - 다른 기여자 2인 이상 찬성 시, merge 진행  
- - 개인이 self-merge 진행 시, conflicts로 인해 다른 기여자들의 Pull requests의 지체를 야기하므로 이를 금함
-=> <u>다수의 검토를 거치므로 선별 된 merge 가능</u>
+ - 개인이 self-merge 진행 시, conflicts로 인해 다른 기여자들의 Pull requests의 지체를 야기하므로 이를 금함  
+=> <u>선별 된 merge 진행으로 인한 발생 가능 conflicts 사전 예방</u> 
 ***
 ### commit
  - Issues에 언급된 내용을 수정하고 이를 commit시 " #번호 " 활용  
