@@ -29,5 +29,4 @@
  => <u>변경 사항 참고에 용이</u> 
 
 ## 자료 수집 및 분류 가이드라인
- - 예시와 같이 각 폴더를 설명하고 개략적인 형식을 지침 하는 내용을 명시할 것
-[예시](https://github.com/pwjdgus/Age_Friendly_City/blob/main/%EB%85%BC%EB%AC%B8/%EC%9E%90%EB%A3%8C%EC%B6%94%EA%B0%80%20%EC%A0%84%20%ED%95%84%EB%8F%85.md)
+ - [예시](https://github.com/pwjdgus/Age_Friendly_City/blob/main/%EB%85%BC%EB%AC%B8/%EC%9E%90%EB%A3%8C%EC%B6%94%EA%B0%80%20%EC%A0%84%20%ED%95%84%EB%8F%85.md)와 같이 각 폴더를 설명하고 개략적인 형식을 지침 하는 내용을 명시할 것
