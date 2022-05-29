@@ -3,6 +3,7 @@
 ex) **help wanted** Label 부착 시, 특정 문제에 대한 도움을 요하는 이슈로 판단  
 ex) **extra attention** Label 부착 시, 긴급한 사항을 다루는 이슈로 판단
 ...  
+  
 => <u>어떤 글인지 파악하기 수월<u/>
 ***
 ### Pull requests 가이드라인
