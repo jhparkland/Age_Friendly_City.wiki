@@ -18,5 +18,5 @@ ex) **extra attention** Label 부착 시, 긴급한 사항을 다루는 이슈�
 => <u>다수의 검토를 거치므로 선별 된 merge 가능</u>
 ***
 ### commit
- - Issues에 언급된 내용을 수정하고 이를 commit시 " #번호 " 활용
+ - Issues에 언급된 내용을 수정하고 이를 commit시 " #번호 " 활용  
 => <u>변경사항 참고에 용이</u> 
